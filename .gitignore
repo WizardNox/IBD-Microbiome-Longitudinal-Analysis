@@ -6,9 +6,6 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
-# Local configuration and secrets
-.env
-.env.*
 
 # Original and generated research data
 data/raw/
