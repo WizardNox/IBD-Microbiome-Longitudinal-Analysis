@@ -1,0 +1,6 @@
+# Direct dependencies for the current HMP2 data-audit and VS Code notebook workflow.
+# Versions match the working local environment reported on 2026-11-28.
+
+numpy==2.2.6
+pandas==2.3.3
+ipykernel==7.3.0
