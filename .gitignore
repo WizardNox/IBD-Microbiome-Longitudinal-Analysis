@@ -6,7 +6,6 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
-
 # Original and generated research data
 data/raw/
 data/interim/
